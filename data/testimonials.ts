@@ -20,7 +20,7 @@ export const testimonials: Testimonial[] = [
     name: "Elena P.",
     rating: 5,
     text: "We reach for the Weekly Linen Planner during long work days almost daily. Sturdy, easy to use, and notes pages at the back turned out to be genuinely useful.",
-    location: "Nolensville, TN",
+    location: "Austin, TX",
   },
   {
     id: "4",
@@ -69,6 +69,6 @@ export const testimonials: Testimonial[] = [
     name: "Thomas J.",
     rating: 5,
     text: "The Linen Gift Box feels well made and looks even better in person. Ivory tissue included, reusable — every detail works the way it should.",
-    location: "Nolensville, TN",
+    location: "Denver, CO",
   },
 ];
