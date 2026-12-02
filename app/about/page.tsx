@@ -32,7 +32,7 @@ export default function AboutPage() {
               shelf, or in a bag.
             </p>
             <p className="mt-4">
-              From {company.address.street} in {company.address.city}, {company.address.state}, we
+              We
               edit a contemporary collection for homes that feel warm, considered, and current.
               The name is the merchandising philosophy: not more things, needful things.
             </p>

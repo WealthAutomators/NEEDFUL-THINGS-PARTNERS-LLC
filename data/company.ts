@@ -5,13 +5,6 @@ export const company = {
   description:
     "NEEDFUL THINGS PARTNERS LLC is a curated contemporary lifestyle retailer offering useful, well-designed objects for modern homes, tables, workspaces, and weekends.",
   email: "needfulthingspartnersllc@gmail.com",
-  address: {
-    street: "1004 Annecy Pkwy",
-    city: "Nolensville",
-    state: "TN",
-    zip: "37135",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/needfulthingspartners",
     facebook: "https://facebook.com/needfulthingspartners",

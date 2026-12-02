@@ -13,11 +13,6 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Image src="/logo/logo.svg" alt={company.name} width={280} height={48} className="mb-5 h-11 w-auto brightness-0 invert" />
             <p className="max-w-sm text-sm leading-relaxed text-primary-foreground/75">{company.description}</p>
-            <p className="mt-5 text-sm leading-relaxed text-primary-foreground/75">
-              {company.address.street}
-              <br />
-              {company.address.city}, {company.address.state} {company.address.zip}
-            </p>
             <a href={`mailto:${company.email}`} className="mt-3 inline-block text-sm underline-offset-4 hover:underline">
               {company.email}
             </a>

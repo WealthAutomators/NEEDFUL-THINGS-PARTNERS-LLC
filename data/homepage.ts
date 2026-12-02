@@ -210,7 +210,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "Useful things, chosen with care.",
   description:
-    "NEEDFUL THINGS PARTNERS LLC began with a simple idea: most homes do not need more stuff. They need a smaller number of objects that are beautiful, practical, and worth keeping. From Nolensville, Tennessee, we edit a contemporary collection for modern everyday life.",
+    "NEEDFUL THINGS PARTNERS LLC began with a simple idea: most homes do not need more stuff. They need a smaller number of objects that are beautiful, practical, and worth keeping. We edit a contemporary collection for modern everyday life.",
   checklist: [
     "Edited across home, kitchen, workspace, travel, and personal care",
     "Materials and forms chosen to last, not to trend",
